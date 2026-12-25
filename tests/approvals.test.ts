@@ -1,4 +1,4 @@
-import { ToolCallId as CallId } from '@deepseek-ai/dsh-llm/brand'
+import { ToolCallId as CallId } from '@deepseek-ai/dsh-llm'
 import { describe, expect, it, vi } from 'vitest'
 import {
   formatApprovalPrompt,
