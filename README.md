@@ -29,7 +29,7 @@ The official ClawBot/iLink integration currently supports private chats only.
 
 - Node.js 22.19 or later
 - pnpm 10.33.4
-- DeepSeek Harness 0.3.0-rc.4 or later
+- DeepSeek Harness 0.4.0-rc.1 or later
 
 ## Prerequisite: ClawBot access
 
